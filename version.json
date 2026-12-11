@@ -1,15 +1,16 @@
 {
-    "version":  "26.8.13",
+    "version":  "26.8.14",
     "mandatory":  false,
-    "publishedAt":  "2026-11-22T13:52:43Z",
-    "downloadUrl":  "https://github.com/YashJadhav11111/gulabs-vijay-tailor-updates/releases/download/v26.8.13/gulabs.vijay.tailor.setup.exe",
+    "publishedAt":  "2026-12-11T11:45:29Z",
+    "downloadUrl":  "https://github.com/YashJadhav11111/gulabs-vijay-tailor-updates/releases/download/v26.8.14/gulabs.vijay.tailor.setup.exe",
     "fileName":  "gulabs.vijay.tailor.setup.exe",
-    "sha256":  "FB11C5B4EDF883A17A877DBF1EEC8FDF65E1F48FE9D33942AD98E9CFFA2D2DF0",
+    "sha256":  "C6018A2CF9D4FB11D36369404A2BDF40E1833816E05E7DD8AC6CD2C951E322E0",
     "releaseNotes":  [
-                         "## v26.8.13",
-                         "- Choose which UPI account received the money (Suryawanshi Collection, Gulab Tailor Malegaon, Gulabs Vijay Tailor), with this month's total shown for each.",
-                         "- Dashboard UPI Accounts: monthly total per account and a printable statement.",
-                         "- Custom measurement for one piece of any garment; regular measurements stay as they were.",
-                         "- Deleting a customer also deletes their orders, bills, payments and measurements."
+                         "## v26.8.14",
+                         "- Round down on Confirm Bill: Paise, ₹10, ₹100 or ₹1000; the cut comes off the fabric bill.",
+                         "- Less than ₹10 left after a payment now counts as Paid.",
+                         "- Mark Delivered in the customer workspace (cannot be undone); delivered and paid orders are closed for editing.",
+                         "- UPI account \u0027Gulabs Vijay Tailor\u0027 renamed \u0027Vijay Tailor\u0027.",
+                         "- Fixed: the update prompt no longer crashes the app on start."
                      ]
 }
