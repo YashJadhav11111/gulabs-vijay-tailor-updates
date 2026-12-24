@@ -1,16 +1,14 @@
 {
-    "version": "26.8.15",
+    "version": "26.8.16",
     "mandatory": false,
-    "publishedAt": "2026-12-24T13:06:13Z",
-    "downloadUrl": "https://github.com/YashJadhav11111/gulabs-vijay-tailor-updates/releases/download/v26.8.15/gulabs.vijay.tailor.setup.exe",
+    "publishedAt": "2026-12-24T16:22:13Z",
+    "downloadUrl": "https://github.com/YashJadhav11111/gulabs-vijay-tailor-updates/releases/download/v26.8.16/gulabs.vijay.tailor.setup.exe",
     "fileName": "gulabs.vijay.tailor.setup.exe",
-    "sha256": "2070E9D2C41511C274F6B1234C93D2F5A2F0F41BAA97AE86ABA03BA91BB4FE30",
+    "sha256": "BE06B11E4600ED2F69D2CD9F5A1A7EC05E1E36A9CD376F9A55AA473330BF8217",
     "releaseNotes": [
-        "## v26.8.15",
-        "- All measurement slips print in one go, with the summary at the end.",
-        "- Send the bill on WhatsApp from the bill preview.",
-        "- New Orders screen with search and date filter.",
-        "- Dashboard day and month summary, which can be printed.",
-        "- Daily automatic backup, saved Extra Notes and Clean Orders."
+        "## v26.8.16",
+        "- An advance to both bills now pays the SC bill first, and the rest goes to GVT.",
+        "- The customer search clears itself when you click outside it.",
+        "- Includes everything in v26.8.15."
     ]
 }
